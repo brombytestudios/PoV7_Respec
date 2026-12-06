@@ -1,5 +1,7 @@
 # PoV7 Respec
 
+> **Unofficial sub mod** by Valheim_Senfdeckel. It is not part of Path of Valheiman and is not made, supported or endorsed by treextr or by the authors of the other mods it works with.
+
 Client plugin that, once per character, resets the passive tree on the first spawn under Path of Valheiman 7 and puts the jewels and gems back into your inventory.
 
 ## Features
